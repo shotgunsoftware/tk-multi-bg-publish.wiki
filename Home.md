@@ -1,7 +1,7 @@
 Welcome to the Wiki Documentation for this ShotGrid Pipeline Toolkit Component!
 
 # Documentation
-Please see the developer documentation [here](https://developer.shotgridsoftware.com/tk-multi-bg-publish/).
+For general Documentation, see the following page: [[Documentation]]
 
 # Release Notes
 For version history and release notes, see the following page: [[Release Notes]] 
