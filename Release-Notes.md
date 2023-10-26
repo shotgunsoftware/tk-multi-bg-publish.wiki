@@ -3,13 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.5
+**2023-Oct-26**
+
+* Improve debug log messages and developer documentation updates.
+
 # v0.1.4
 **2023-Jun-29**
 
-## What's Changed
 * Updates for Alias and VRED
-
-**Full Changelog**: https://github.com/shotgunsoftware/tk-multi-bg-publish/compare/v0.1.3...v0.1.4
 
 # v0.1.3
 **2023-Feb-24**
